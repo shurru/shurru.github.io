@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Welcome to Dr. Shruthi Suresh's website"
-excerpt: "PhD in Biomedical Enginering. Passionate about AI in health and wearables"
+excerpt: "PhD in Biomedical Engineering. Passionate about AI in health and wearables"
 author_profile: true
 redirect_from: 
   - /about/
@@ -9,7 +9,7 @@ redirect_from:
 ---
 ### WELCOME 
 
-I am a data scientist exploring how AI and data science can contribute to improving the quality of life of individuals with disabilities. 
+I am a Sensor Engineer at Apple, where I lead research and development of signal-processing and machine learning algorithms for wearable physiological sensing. I am passionate about how AI and data science can contribute to improving the quality of life of individuals with disabilities. 
 
 My PhD thesis characterized and detected episodes of aberrant behavior in the "fight or flight" response (Autonomic Dysreflexia) in people with spinal cord injuries.
 
